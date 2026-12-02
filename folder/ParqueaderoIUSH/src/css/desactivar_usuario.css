@@ -1,0 +1,55 @@
+.alinearContenidoVertical {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  align-items: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+button {
+  background: #5d1ea0e9;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  width: 80%;
+  color: white;
+  cursor: pointer;
+}
+
+.input-login {
+  width: 80%;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+}
+
+.btn-pequeno {
+  width: auto;
+  height: 100px;
+  padding: 0 10px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.logo-grande {
+  width: 110px;
+}
+
+.input-login::placeholder {
+  font-size: 11px;
+}

@@ -1,0 +1,73 @@
+.alinearContenidoVertical {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  align-items: center;
+}
+
+button {
+  background: #5d1ea0e9;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  width: 80%;
+  color: white;
+  cursor: pointer;
+}
+
+.input-login {
+  width: 80%;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+.encabezado {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  width: 150px;
+}
+
+.btn-pequeno {
+  width: auto;
+  height: 100px;
+  padding: 0 10px;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.Bueno {
+  width: 90px;
+}
+
+.tarjeta-grande {
+  width: 78%;
+  padding: 60px 20px;
+  background: #ece4fb;
+  border-radius: 60px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.texto-intro {
+  width: 80%;
+  margin: 0;
+  font-size: 11px;
+}
+
+.btn-secundario {
+  background: #ece4fb;
+  color: #5d1ea0;
+  height: 30px;
+  font-size: 11px;
+}
+
+.texto-rojo {
+  color: #a01530;
+}
